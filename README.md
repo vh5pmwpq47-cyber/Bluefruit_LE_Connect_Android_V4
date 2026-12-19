@@ -31,3 +31,4 @@ Unless otherwise specified, all files produced by Adafruit are covered by an [MI
 Files produced by Nordic Semiconductors are covered by their own license terms, as detailed in the file headers and appropriate folders. Please carefully review the license requirements before using this source code in your own application.
 
 
+test build
